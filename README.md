@@ -108,6 +108,11 @@ Signals included:
 
 Metric attributes are intentionally low-cardinality (status/protocol/mode only).
 
+In the `examples` folder is an example Opentelemetry collector configuration `otel-collector.yaml`. Using the Docker command below you can start an Operntelemetry collector instance with this config and check out the generated metrics and tracing data.
+```bash
+docker run --rm -p 4318:4318 -v "$PWD/examples/otel-collector.yml:/etc/otelcol/config.yaml" otel/opentelemetry-collector:latest --config /etc/otelcol/config.yaml
+```
+
 ## Connection statuses
 
 ### Session statuses
